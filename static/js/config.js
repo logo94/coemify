@@ -11,6 +11,6 @@ export const CONFIG = {
     NAVIDROME_URL: "https://coemify.pikapod.net",
 
     // Dimensione massima del file da caricare.
-    // n8n accetta di default richieste fino a 16 MB (N8N_PAYLOAD_SIZE_MAX).
-    MAX_UPLOAD_MB: 16,
+    // n8n accetta di default richieste fino a 100 MB (N8N_PAYLOAD_SIZE_MAX).
+    MAX_UPLOAD_MB: 100,
 };

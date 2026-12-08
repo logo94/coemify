@@ -7,7 +7,7 @@
     { "nome": "NoTube",      "url": "https://notube.link/it/youtube-app-445",               "incorporabile": true },
     { "nome": "FLVTO",     "url": "https://flvto.world/",                  "incorporabile": true },
     { "nome": "Coming Out Cops",     "url": "https://comingoutcops.ca/",                  "incorporabile": true },
-    { "nome": "YT to MP3",     "url": "https://yt-to-mp3.net/",                  "incorporabile": true },
+    { "nome": "YT to MP3",     "url": "https://yt-to-mp3.net/",                  "incorporabile": false },
     { "nome": "y2mate",                "url": "https://v1.y2mate.nu/",                 "incorporabile": false }
   ]
 }
